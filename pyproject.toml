@@ -25,3 +25,6 @@ dependencies = [
 
 [project.scripts]
 kuaidi100-mcp = "kuaidi100_mcp.api_mcp:mcp.run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kuaidi100_mcp"]
